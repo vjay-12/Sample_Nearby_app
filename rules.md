@@ -1,0 +1,4 @@
+- Use Python FastAPI for backend
+- Use React with Tailwind CSS for frontend
+- Keep code clean and well commented
+- Mobile-first design always
